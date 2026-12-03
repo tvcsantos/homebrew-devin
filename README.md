@@ -1,5 +1,18 @@
 # homebrew-devin
 
+> [!WARNING]
+> **This repository is archived and no longer maintained.**
+>
+> Devin for Terminal is now available directly from Homebrew as the official [`devin-cli`](https://formulae.brew.sh/cask/devin-cli#default) cask, which replaces this tap. Please migrate:
+>
+> ```bash
+> brew uninstall devin
+> brew untap tvcsantos/devin
+> brew install --cask devin-cli
+> ```
+>
+> The formula in this tap will not receive further updates.
+
 > **Fun fact:** This entire repository — the formula, the CI workflows, this README — was built by [Devin](https://cli.devin.ai) itself. Yes, Devin wrote its own Homebrew installer. If that's not self-service, I don't know what is. 🤖🍺
 
 Homebrew tap for [Devin for Terminal](https://cli.devin.ai) — a command-line coding agent powered by Devin's intelligence.
